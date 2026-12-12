@@ -54,6 +54,5 @@ Test all changes before creating a commercial release.
 
 Linux Edition
 
-To get the Linux edition of LifeOS Vault, go to:
-
-    editions/linux
+To get the Linux edition files, go to:
+https://github.com/AmirAli-zamani/LifeOs/tree/main/editions/linux
